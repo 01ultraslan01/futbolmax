@@ -75,7 +75,7 @@ https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/20.m3u8
 #EXTINF:-1 tvg-logo="https://saraydorf.de/spor/img/logo/tivibuspor4.png" group-title="Spor KANALLARI",Tivibu Spor 4 HD
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/21.m3u8
 #EXTINF:-1 tvg-logo="https://saraydorf.de/spor/img/logo/trt1.png" group-title="Spor KANALLARI",TRT1 HD
-https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/22.m3u8
+https://trt.daioncdn.net/trt-1/master.m3u8?app=web
 #EXTINF:-1 tvg-logo="https://saraydorf.de/spor/img/logo/atv.png" group-title="Spor KANALLARI",ATV HD
 https://proxy.codenet.lol/live/A9A74EDC2AC55530B4D98B43C56B7908/49.m3u8
 #EXTINF:-1 tvg-logo="https://saraydorf.de/spor/img/logo/a2.png" group-title="Spor KANALLARI",A2 TV HD
